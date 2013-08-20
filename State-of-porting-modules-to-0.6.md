@@ -2,7 +2,7 @@ This page is intended to keep tracks of the questions and issues raising when po
 
 # General questions:
 
-- *module or model/view in help patchers ? *
+- *module or model/view in help patchers*
 we agreed in Albi that the help patchers should be named after the model (because they can be accessed both by alt-cliking on the model and from the view/module's top left menu) - OK, but should we have a model and a view in this help patcher ? or just a module ? the latter makes it easier to copy/paste, but it might also be confusing ?
 
 # Module-related notes :
