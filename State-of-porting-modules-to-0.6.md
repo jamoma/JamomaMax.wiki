@@ -5,6 +5,8 @@ This page is intended to keep tracks of the questions and issues raising when po
 - **module or model/view in help patchers** ?
 we agreed in Albi that the help patchers should be named after the model (because they can be accessed both by alt-cliking on the model and from the view/module's top left menu) - OK, but should we have a model and a view in this help patcher ? or just a module ? the latter makes it easier to copy/paste, but it might also be confusing ?
 
+- we need an automated script for converting 0.5 preset files to the 0.6 format, see https://github.com/jamoma/JamomaMax/issues/301
+
 # Module-related notes :
 (if possible, also commented in models/views)
 
