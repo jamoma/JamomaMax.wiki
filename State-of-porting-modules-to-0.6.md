@@ -22,3 +22,8 @@ we agreed in Albi that the help patchers should be named after the model (becaus
 
 - samplePlayer : that was another tough one. the author of this one should also check. I haven't tried it. I also couldn't figure out where is the UI (maybe there isn't ?) for the loopsync/active and loopsync/mode parameters. 
 - samplePlayer2 : I couldn't understand where the module is (was it missing or was it lost with the conversion script ????)
+
+
+- input% : what is camera/grabber supposed to do ? (more than camera/direct does)
+
+- gl.videoplane% : unsure about /video/genframe and the way it should be implemented
