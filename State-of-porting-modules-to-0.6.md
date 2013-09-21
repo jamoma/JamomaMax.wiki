@@ -25,5 +25,6 @@ we agreed in Albi that the help patchers should be named after the model (becaus
 
 
 - input% : what is camera/grabber supposed to do ? (more than camera/direct does)
+what is camera/updaterate supposed to do ? (couldn't find it in the algorithm)
 
 - gl.videoplane% : unsure about /video/genframe and the way it should be implemented
