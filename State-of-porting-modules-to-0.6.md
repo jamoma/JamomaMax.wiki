@@ -7,8 +7,12 @@ we agreed in Albi that the help patchers should be named after the model (becaus
 
 - we need an automated script for converting 0.5 preset files to the 0.6 format, see https://github.com/jamoma/JamomaMax/issues/301
 
+- j.model: neither model/documentation/generate nor model:documentation/generate works for generating the documentation
+
 # Module-related notes :
 (if possible, also commented in models/views)
+
+- template : 
 
 - 10harmonics~ : why is the factors parameter a list, when the harmonic.*/gain is an array of floats ?
 
