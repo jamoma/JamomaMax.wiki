@@ -28,7 +28,7 @@ we agreed in Albi that the help patchers should be named after the model (becaus
 
 - filePlayer~: that was a tough one !!!! I've done my best to understand how this model works, but I guess you'll have to fix a couple things, Trond, to have it working… in particular, there are some modules missing in the help patchers
 
--fluidSynth : I don't know fluidSynth so I couldn't try it
+- fluidSynth : I don't know fluidSynth so I couldn't try it
 
 - samplePlayer : that was another tough one. the author of this one should also check. I haven't tried it. I also couldn't figure out where is the UI (maybe there isn't ?) for the loopsync/active and loopsync/mode parameters. 
 - samplePlayer2 : I couldn't understand where the module is (was it missing or was it lost with the conversion script ????)
