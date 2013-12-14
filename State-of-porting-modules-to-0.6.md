@@ -9,6 +9,10 @@ we agreed in Albi that the help patchers should be named after the model (becaus
 
 - j.model: neither model/documentation/generate nor model:documentation/generate works for generating the documentation
 
+- in the More subpatcher that is in each audio-module, I guess we should adopt a more 0.6 way of doing things, i.e. either using [j.send /theModule/theParam] or a [j.remote /theModule/theParam] - I (PB) would vote for the latter.
+- also I don't find it very handy that the module is not visible when playing with its parameters (in the other tabs) : the best option IMHO would be to have the module subpatcher (the one named Basic) as a separate window. 
+- These 2 ideas are implemented in filter~.model.maxhelp
+
 # Module-related notes :
 (if possible, also commented in models/views)
 
@@ -18,15 +22,16 @@ we agreed in Albi that the help patchers should be named after the model (becaus
 
 - audiounit~ : do we still need this one at all (now that vst~ handles AU plugins)
 
-- balance~ : should this model have j.in~/out~ ? if not, how do we get the output signal (e.g. for metering…) - maybe just with a j.send~ ? (which BTW doesn't work, Théo)
+- balance~ : should this model have j.in~/out~ ? 
 
-- input~ : it looks a bit strange that audio/gain is in midi, just to be converted into linear just after - but I guess that it's because you want to handle it in midi in cellists, Trond, right ? - though I guess we should find a better way to do that in the long run… 
+- input~ : there is a comment (in the model) about turning the play button off when loading a new sound. I have managed this with the file name (in the view). Is this OK with yuou, Trond ?
 
-- filePlayer~: that was a tough one !!!! I've done my best to understand how this model works, but I guess you'll have to fix a couple things, Trond, to have it working… in particular, I haven't worked on the help patchers
+- filePlayer~: that was a tough one !!!! I've done my best to understand how this model works, but I guess you'll have to fix a couple things, Trond, to have it working… in particular, there are some modules missing in the help patchers
+
+-fluidSynth : I don't know fluidSynth so I couldn't try it
 
 - samplePlayer : that was another tough one. the author of this one should also check. I haven't tried it. I also couldn't figure out where is the UI (maybe there isn't ?) for the loopsync/active and loopsync/mode parameters. 
 - samplePlayer2 : I couldn't understand where the module is (was it missing or was it lost with the conversion script ????)
-
 
 - input% : what is camera/grabber supposed to do ? (more than camera/direct does)
 what is camera/updaterate supposed to do ? (couldn't find it in the algorithm)
