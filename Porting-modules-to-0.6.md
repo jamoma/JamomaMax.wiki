@@ -2,18 +2,21 @@ This page is intended to:
 - document the various required steps to port a Jamoma0.5 module to 0.6
 - keep tracks of the questions and issues raising when porting modules towards 0.6.
 
+# How to port modules to 0.6
+
+- convert preset files (or redo them if you have few modules)
+ 
 # General questions:
 
 - **module or model/view in help patchers** ?
 we agreed in Albi that the help patchers should be named after the model (because they can be accessed both by alt-cliking on the model and from the view/module's top left menu) - OK, but should we have a model and a view in this help patcher ? or just a module ? the latter makes it easier to copy/paste, but it might also be confusing ?
 
-- we need an automated script for converting 0.5 preset files to the 0.6 format, see https://github.com/jamoma/JamomaMax/issues/301
-
 - j.model: neither model/documentation/generate nor model:documentation/generate works for generating the documentation
 
-- in the More subpatcher that is in each audio-module, I guess we should adopt a more 0.6 way of doing things, i.e. either using [j.send /theModule/theParam] or a [j.remote /theModule/theParam] - I (PB) would vote for the latter.
-- also I don't find it very handy that the module is not visible when playing with its parameters (in the other tabs) : the best option IMHO would be to have the module subpatcher (the one named Basic) as a separate window. 
-- These 2 ideas are implemented in filter~.model.maxhelp
+- Maxhelp policy questions:
+• in the More subpatcher that is in each audio-module, I guess we should adopt a more 0.6 way of doing things, i.e. either using [j.send /theModule/theParam] or a [j.remote /theModule/theParam] - I (PB) would vote for the latter.
+• also I don't find it very handy that the module is not visible when playing with its parameters (in the other tabs) : the best option IMHO would be to have the module subpatcher (the one named Basic) as a separate window. 
+• These 2 ideas are implemented in filter~.model.maxhelp
 
 # Module-related notes :
 (if possible, also commented in models/views)
