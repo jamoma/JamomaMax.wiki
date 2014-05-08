@@ -13,6 +13,7 @@ Modules are just convenience patchers that contain a model and its associated vi
 
 In order to convert a module to model and view, follow the next steps:
 
+## General operations
 - make a copy of your folder (or better, a new branch, if it is git-versioned)
 - first do a find/replace in all your modules (this is possible in many text editors, such as TextMate or textwrangler), with the following changes:
 jcom. -> j.
@@ -23,17 +24,18 @@ value/stepsize -> stepsize
 - rename jalg.whatever.maxpat to whatever.model.maxpat, and jmod.whatever.maxpat to whatever.view.maxpat
 (if you didn't have a separate jalg patcher, just duplicate your module patcher and rename the duplicate to .model)
 
-- in the model patcher:
-• add a j.model object, with an inlet and outlet attached to it, put it on the right of your patcher
-• copy all j.parameters from your .view patcher to the model (don't forget the inspector patcher)
-• reconnect each connection from j.oscroute to the corresponding j.parameter - delete unconnected j.oscroutes along the way
-• if it is a audio module, create one j.in object per audio input (resp. j.out per output) - place them between the inlet and the appropriate inlet of your audio algorithm (resp. j.out per outlet) - number them increasingly
+##  in the model patcher:
+- add a j.model object, with an inlet and outlet attached to it, put it on the right of your patcher
+- copy all j.parameters from your .view patcher to the model (don't forget the inspector patcher)
+- reconnect each connection from j.oscroute to the corresponding j.parameter - delete unconnected j.oscroutes along the way
+- if it is a audio module, create one j.in object per audio input (resp. j.out per output) - place them between the inlet and the appropriate inlet of your audio algorithm (resp. j.out per outlet) - number them increasingly
   
-- in the view patcher:
-• change jcom.hub to j.view 
-• rename all j.parameter objects to j.remote, remove all attributes (leave the name argument, though)
-• if you had an inspector patcher, just connect it to the rightmost outlet of j.ui (the next time j.ui will be instanciated, it will show a little (+) button allowing to open this inspector patcher)
+## in the view patcher:
+- change jcom.hub to j.view 
+- rename all j.parameter objects to j.remote, remove all attributes (leave the name argument, though)
+- if you had an inspector patcher, just connect it to the rightmost outlet of j.ui (the next time j.ui will be instanciated, it will show a little (+) button allowing to open this inspector patcher)
 
+## Documentation and wrap-up:
 - convert preset files (or redo them if you have few modules)
  
 # General questions:
