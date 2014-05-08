@@ -6,3 +6,4 @@ One particular property is :value, which only applies to a certain set of nodes 
 Some nodes also have methods, which don't hold any value or information, but trigger some internal action (such as /some/node:inc which will increment the :value of the chosen :stepsize)
 
   
+for in-depth explanations about this, see http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/attributes-in-0-7-td7580955.html
