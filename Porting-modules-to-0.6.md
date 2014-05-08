@@ -1,4 +1,6 @@
-This page is intended to keep tracks of the questions and issues raising when porting modules towards 0.6.
+This page is intended to:
+- document the various required steps to port a Jamoma0.5 module to 0.6
+- keep tracks of the questions and issues raising when porting modules towards 0.6.
 
 # General questions:
 
