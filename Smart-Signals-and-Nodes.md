@@ -27,12 +27,12 @@ Email correspondence from jamoma-devel follows.
 > > I might be really wrong here, so please feel free to discard this idea.
 > >
 > > If we back up and stop thinking about Max patches for a minute, and instead we just thinking about a tree structure.  The tree structure is represented in various ways, one of which is our OpenSoundControl namespace.  Like this:
-> ><pre>
+> >
                              bitdepth
             aDegradeModule <
 myPatcher <                  srRatio
             anotherModule
-</pre>
+
 > >
 > > I'm imagining that the hub represents the two nodes in this tree named "aDegradeModule" and "anotherModule".  The hub, as the representative of this node in the tree, should be able to provide the information about activity of itself and its sub-nodes.
 > >
