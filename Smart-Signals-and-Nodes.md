@@ -32,7 +32,7 @@ Email correspondence from jamoma-devel follows.
             aDegradeModule <
 myPatcher <                  srRatio
             anotherModule
-***
+
 
 
 > >
