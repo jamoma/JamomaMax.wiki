@@ -32,6 +32,8 @@ Email correspondence from jamoma-devel follows.
             aDegradeModule <
 myPatcher <                  srRatio
             anotherModule
+***
+
 
 > >
 > > I'm imagining that the hub represents the two nodes in this tree named "aDegradeModule" and "anotherModule".  The hub, as the representative of this node in the tree, should be able to provide the information about activity of itself and its sub-nodes.
