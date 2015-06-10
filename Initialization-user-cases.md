@@ -12,3 +12,18 @@ https://gist.github.com/jln-/75bc8c661269afd8b1c3#file-gistfile1-txt
 
 https://gist.github.com/bltzr/24b96a591f9bea11c110
 
+
+
+***
+
+Some sketches we made of the expected behavior on the whiteboard during the Lyon workshop:
+
+This assumes the redesign is made, with a cascading behavior (i.e. only the hierarchical topmost value is sent), and that there is a j.application (or whatever) externals, which allows to manage the whole Jamoma application, somehow as if it was a model. 
+
+- with default and preset values:
+
+![](http://imagebin.ca/v/24mQ5YPbxR9F)
+
+- without any default or preset value set for the parameter 'p'
+
+![](http://imagebin.ca/v/24mPvsKSaXUQ)
