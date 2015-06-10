@@ -22,8 +22,8 @@ This assumes the redesign is made, with a cascading behavior (i.e. only the hier
 
 - with default and preset values:
 
-![](http://imagebin.ca/v/24mQ5YPbxR9F)
+![](http://ibin.co/24mPHHqrIXAH)
 
 - without any default or preset value set for the parameter 'p'
 
-![](http://imagebin.ca/v/24mPvsKSaXUQ)
+![](http://ibin.co/24mQ5YPbxR9F)
