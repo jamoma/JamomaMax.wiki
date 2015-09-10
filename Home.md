@@ -8,7 +8,7 @@ Welcome to the JamomaMax wiki!
 
 ## Specifications for objects
 
-* [j.in% and j.out%](https://github.com/jamoma/JamomaMax/wiki/_new?wiki[name]=j.in%25%20and%20j.out%25)
+* [j.in% and j.out%](https://github.com/jamoma/JamomaMax/wiki/j.in%25-and-j.out%25)
 
 ## Design Considerations
 
