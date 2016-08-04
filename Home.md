@@ -22,4 +22,7 @@ Welcome to the JamomaMax wiki!
 
 [Smart signals and nodes](https://github.com/jamoma/JamomaMax/wiki/Smart-Signals-and-Nodes)
 
+Cascading initialization and preset management
+
+Aliases / renaming models 
 
